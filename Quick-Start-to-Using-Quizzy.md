@@ -1,5 +1,3 @@
-# Getting Started!
-
 ## Main Menu
 
 Upon opening Quizzy, you will be placed on the main menu of the application. This should look something like this:
