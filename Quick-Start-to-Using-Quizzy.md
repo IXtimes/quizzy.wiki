@@ -38,7 +38,7 @@ Once you submit a question to your deck, it will appear on the left sidebar. Fro
 
 ![image](https://github.com/IXtimes/quizzy/assets/76580170/94b87c76-8ec0-446f-b6a4-0673108c51f4)
 
-By default in online mode, Quizzy would write an explanation for why the correct answer is correct for the current question with respect to the domain and context provided. However, since we are in offline mode, you will not be provided an explanation by default and should provide your own. This can only be done by editing a question, so lets click on the question that we just created.
+By default in online mode, Quizzy would write an explanation for why the correct answer is correct for the current question with respect to the domain and context provided. However, since we are in offline mode, you will not be provided an explanation by default and should provide your own. This can only be done by editing a question, so let us click on the question that we just created.
 
 ![image](https://github.com/IXtimes/quizzy/assets/76580170/39141224-eff2-4a12-a7b2-2ad311667d38)
 
@@ -48,13 +48,36 @@ Moving onto saving quiz decks, you can do so at the bottom of the deck list usin
 
 ### Practice Test Builder
 
-Once you have submitted **THREE** questions to the deck you can make a practice quiz using the bottom right section. This section includes some simple settings for configuring the practice test and some buttons to specify what proportion of the quiz should be AI-Generated. Since we are in offline mode, you will only be able to make "Rehersed" practice tests, those that have no AI-Generated questions.
+Once you have submitted **THREE** questions to the deck you can make a practice quiz using the bottom right section. This section includes some simple settings for configuring the practice test and some buttons to specify what proportion of the quiz should be AI-generated. Since we are in offline mode, you will only be able to make "Rehearsed" practice tests, those that have no AI-Generated questions.
 
-The 3 sliders above these buttons configure some aspects as to which the quiz is generated. The first slider specifies how many questions should the quiz contain, ranging between a minimum of 3 questions and the total number of questions in the current deck. The next slider specifies how many questions should appear per page, ranging between a minimum of 1 question per page to a maximum of 50 (for performance reasons). Lastly you can specify the chance a question is an FRQ instead of a multiple choice question. Its important to emphasize that this is a **CHANCE** to be an FRQ, so its not an exact proportion.
+The 3 sliders above these buttons configure some aspects to which the quiz is generated. The first slider specifies how many questions should the quiz contain, ranging between a minimum of 3 questions and the total number of questions in the current deck. The next slider specifies how many questions should appear per page, ranging between a minimum of 1 question per page to a maximum of 50 (for performance reasons). Lastly, you can specify the chance a question is an FRQ instead of a multiple-choice question. It is important to emphasize that this is a **CHANCE** to be an FRQ, so it is not an exact proportion.
 
-Once you specify those settings you can last impose a time limit for the quiz to be taken in. By default this is 0, meaning there is no time limit for this practice quiz, but this number can be as large as you wish!
+Once you specify those settings you can impose a time limit for the quiz to be taken in. By default this is 0, meaning there is no time limit for this practice quiz, but this number can be as large as you wish!
 
 Once you have configured your settings for the practice test, you can generate it using the green "Rehersed" button at the bottom of the frame to open the quiz view.
 
 ## Quiz View
 
+Once you create a practice quiz, you will be sent to the quiz view window. This section is designed to be like that of a typical online exam so most of your interactions should be self-explanatory. You should be in a view similar to this:
+
+![image](https://github.com/IXtimes/quizzy/assets/76580170/fcd7e1ba-f737-45ad-a60d-cab6294cf520)
+
+Here you will have all of the questions listed at the top in which you can jump to any question at any time. This frame will also keep track of your progress through the quiz by graying out already-answered questions. Questions can be multiple-choice or multi-select depending on the number of correct answers, and you can denote between each based on whether your selections show a checkmark (for multi-select) or not. Each question additionally has a flag toggle that will allow you to flag a question to view later in the quiz builder. It does not serve any marking functionality otherwise within the quiz view. If a quiz takes multiple pages you can pan between pages using the buttons at the bottom.
+
+Once you are completed with your quiz, you can submit it for grading using the green "submit quiz" button at the bottom of the page. It may not be there if there are multiple pages, since it will be on the last page of the quiz. Once you press it and confirm, you will be taken to the first question of the quiz, with each question graded against the correct answer associated with the question:
+
+![image](https://github.com/IXtimes/quizzy/assets/76580170/c8a3f2f4-2fc6-444c-9b5d-bae9ee6ac9ed)
+
+At the top, you will see your overall grade for the quiz along with an associated letter grade. You will notice that the quiz navigator that lets you jump between questions will be color-coded based on what questions you got correct or incorrect. Each question will also render its explanation and the correct answer below it. You can return to the question builder using the associated button below your overall grade. This grade is not saved so if you want you can log it for your own records.
+
+If you flag a question, it will appear back in the deck view with a flag icon on it for your reference:
+
+![image](https://github.com/IXtimes/quizzy/assets/76580170/84a25d3e-70ee-421b-aefc-ebca7d59b64c)
+
+## Loading a Deck
+
+Once you have saved your question deck, you can reopen it from the main menu by selecting: "Import preexisting quiz" and selecting the associated .qizy file. This allows you to also configure the domain and context for a question if you wish to update it.
+
+## Conclusion
+
+With that, that is the main underlying functionality of Quizzy (minus the AI-enhanced features). Overall Quizzy works great as a more formal prep for college-based exams in tools like Blackboard or Canvas. It has additional features that allow for fairer free-response grading, code/image/LaTeX embedding, and of course AI-enhanced features that are covered in their own sections.
