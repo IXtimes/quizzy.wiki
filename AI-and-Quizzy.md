@@ -1,0 +1,3 @@
+# AI and Quizzy
+
+The core of Quizzy and why it was created was for its AI-enhanced features to provide missing elements to questions if you don't have them, provide insightful explanations from a different point of view, and write new questions to prepare for a more unknown exam environment. That being said, due to the design of Quizzy and putting the power into the user's hands, there is a bit of setup to use these features within Quizzy.
