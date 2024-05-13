@@ -6,9 +6,20 @@ Upon opening Quizzy, you will be placed on the main menu of the application. Thi
 
 The **settings** section of the main menu will be covered in its own section, so for now we'll just ignore it for the sake of getting started with the base features of the application. The top section of the main menu is where you can start making a new quiz. The 2 fields here are important mainly for the AI-enhanced capabilities of this application, and in a way for categorizing this quiz from others made with the application.
 
-To quickly summarize these fields so we can get into quiz creation, the **domain** is the subject domain for which the quiz is over. This should be relatively short and specific. More details on the domain will be covered in its section. Following that is the **context**, which is additional information that you provide so that results are more curated to your specific notes rather than general information.
+### Quiz Definition
 
-While providing information in both of these fields greatly improves the accuracy of generated fields and questions, it is not largely required for making practice quizzes. When you are finished with these fields, you can click on the "Create new quiz" button to open the builder window of the application.
+To summarize these fields so we can get into quiz creation:
+* Domain: The subject domain for which the quiz is over. This should be relatively short, noun-based description of what the subject domain of this quiz is about. This should be short, but also specific in its definition. For example, instead of specifying "Data Structures in Computer Programming," you should more specifically list out the subjects of the exam rather than the class as a whole. In this case, we should instead use a domain like "Binary Search Trees, Heaps, Sorting Algorithms, Union-Find Structures, ..." 
+* Context: Additional information that you provide so that results are more curated to your specific notes rather than general information. This can be a loose dataset of information such as the plaintext of notes, textbook passages, lecture slides, or any other specific information that should be referenced for information instead of a general database.
+
+While providing information in both of these fields greatly improves the accuracy of generated fields and questions, it is not largely required for making practice quizzes, especially if you are going to be working in offline mode. When you are finished with these fields, you can click on the "Create new quiz" button to open the builder window of the application.
+
+### Settings
+
+The bottom frame is used to define the settings for the AI-enhanced content. Obtaining and entering an OpenAI API Key will be covered in its own section but to explain the other 3 options:
+* Model: The AI model to use when generating questions. For specificity (and for pricing), GPT-3.5 refers to the gpt-3.5-turbo model while GPT-4.0 refers to the gpt-4.0-model.
+* Offline Mode: Whether to open Quizzy in offline mode, which essentially is just a toggle for disabling AI-enhanced features. If you do not provide a valid OpenAI API Key, this will default to Yes.
+* Context Cutoff: The word cutoff for the context section of the Quiz Definition. This cutoff is selected as a random sequential subset of the context provided for a quiz whenever a prompt is needed. This option was added to reduce the cost of queries even further while still allowing for lengthy context fields.
 
 For this quick start, you will be prompted with the following information window regarding not providing an API key:
 
@@ -24,7 +35,9 @@ Once you have entered the initial information for the quiz, you will open the "Q
 
 ### Question Builder
 
-There are a few elements here to discuss briefly, and they will be covered in more detail in their sections. The main area of focus is the question builder frame in the top right corner of the interface. Here is where you will create and add questions to your "deck." The question field is required for every question entered in the deck, which is simply the question you want to ask. This can be made on your own from your own notes or taken from a preexisting practice quiz, homework, or some other forum.
+There are a few elements here to discuss briefly, and they will be covered in more detail in their sections. The main area of focus is the question builder frame in the top right corner of the interface. Here is where you will create and add questions to your "deck." The question field is required for every question entered in the deck, which is simply the question you want to ask. This can be made on your own from your own notes or taken from a preexisting practice quiz, homework, or some other forum. 
+
+In addition, you will notice that there are options to force the question to be a multiple-choice (MC) question or a free-response question (FRQ). These toggles simply will overwrite the quiz generator settings for these options on this question, forcing it to always take one of these 2 formats. By default, the question will be set to take on either of these options, but that may not always apply to all question types.
 
 With the question entered, you can add the correct answer(s) to the question by pressing on the green plus (+) button and adding the correct answer text there. Vice, you can add the incorrect answer(s) to the question by pressing on the red plus (+) button and adding the incorrect answer text there. There is no limit to the length or number of answer choices that you can add to a question, however, it is important to note that being in offline mode, you MUST provide at least 1 correct answer and 1 incorrect answer for each question.
 
